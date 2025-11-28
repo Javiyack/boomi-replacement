@@ -7,9 +7,8 @@ terraform {
   }
 }
 
-provider "aws" {
-  region = var.aws_region
-}
+# Provider configuration moved to provider_local.tf for simulation
+
 
 # --- S3 Bucket for Salesforce Data ---
 resource "aws_s3_bucket" "data_bucket" {
